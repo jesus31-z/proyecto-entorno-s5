@@ -1,0 +1,14 @@
+# Entorno virtual (Para no subir gigas de carpetas basura)
+.venv/
+venv/
+ENV/
+
+# Variables de entorno (¡Súper importante por seguridad!)
+.env
+
+# Archivos temporales de Python (Compilados automáticos)
+**/__pycache__/
+*.pyc
+
+# Base de datos local de desarrollo
+*.db
